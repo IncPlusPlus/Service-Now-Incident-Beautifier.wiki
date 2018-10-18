@@ -1,3 +1,3 @@
-Welcome to the Service-Now-Incident-Beautifier wiki!
+Welcome to the wiki!
 
-If you need directions please look to the sidebar to the right.
+Navigate to a desired page by clicking its name below the Table of Contents on the right side of the page.
