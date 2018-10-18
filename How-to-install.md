@@ -1,2 +1,2 @@
-[Click here](https://github.com/IncPlusPlus/Service-Now-Incident-Beautifier/wiki/Install-in-Google-Chrome) if you use Google Chrome.  
-[Click here](https://github.com/IncPlusPlus/Service-Now-Incident-Beautifier/Install-in-Firefox) if you use Firefox.  
+[Click here](../Install-in-Google-Chrome) if you use Google Chrome.  
+[Click here](../Install-in-Firefox) if you use Firefox.  
