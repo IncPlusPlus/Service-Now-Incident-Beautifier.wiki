@@ -1,4 +1,4 @@
-# My menu
+# Table of Contents
 * [Home][home]
 * [What is Service Now Incident Beautifier?][about]
 * [FAQs][faq]
