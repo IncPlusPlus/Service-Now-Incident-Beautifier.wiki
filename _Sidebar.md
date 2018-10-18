@@ -1,7 +1,7 @@
 # My menu
 * [Home][home]
 * [What is Service Now Incident Beautifier?][about]
-* [TWill this do something to my computer?][concerns]
+* [Will this do something to my computer?][concerns]
 * [How to install][install]
   * [Install in Google Chrome][chromeinstall]
 * [How to use the script][usage]
