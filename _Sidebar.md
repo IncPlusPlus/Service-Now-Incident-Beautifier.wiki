@@ -8,11 +8,11 @@
   * [Install in Firefox][firefoxinstall]
 * [How to use the script][usage]
 
-[home]: ../Home
-[about]: ../What-is-Service-Now-Incident-Beatifier%3F
-[faq]: ../FAQs
-[concerns]: ../Will-this-do-something-to-my-computer%3F
-[install]: ../How-to-install
-[chromeinstall]: ../Install-in-Google-Chrome
-[firefoxinstall]: ../Install-in-Firefox
-[usage]: ../How-to-use-this-script
+[home]: ../wiki/Home
+[about]: ../wiki/What-is-Service-Now-Incident-Beatifier%3F
+[faq]: ../wiki/FAQs
+[concerns]: ../wiki/Will-this-do-something-to-my-computer%3F
+[install]: ../wiki/How-to-install
+[chromeinstall]: ../wiki/Install-in-Google-Chrome
+[firefoxinstall]: ../wiki/Install-in-Firefox
+[usage]: ../wiki/How-to-use-this-script
